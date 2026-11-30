@@ -47,6 +47,13 @@ public class PersonService {
 		p.setLastName("melegy");
 		persons.add(p);
 		
+		p = new Person();
+		p.setId("6");
+		p.setAge(29);
+		p.setFirstName("nader");
+		p.setLastName("melegy");
+		persons.add(p);
+		
 	}
 	public Person getPerson(String id) {
 		for(Person person:persons) {
