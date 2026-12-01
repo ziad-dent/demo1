@@ -53,6 +53,13 @@ public class PersonService {
 		p.setFirstName("nader");
 		p.setLastName("melegy");
 		persons.add(p);
+		p = new Person();
+		
+		p.setId("7");
+		p.setAge(20);
+		p.setFirstName("ghada");
+		p.setLastName("melegy");
+		persons.add(p);
 		
 	}
 	public Person getPerson(String id) {
